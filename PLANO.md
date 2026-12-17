@@ -994,7 +994,7 @@ script-src 'self' [+ https://accounts.google.com/gsi/client];
 style-src 'self' [+ https://accounts.google.com/gsi/style];
 img-src 'self';
 font-src 'self';
-connect-src 'self' https://syyt.tech [+ https://accounts.google.com/gsi/];
+connect-src 'self' https://apirivo.noirdataintelligence.com [+ https://accounts.google.com/gsi/];
 frame-src [https://accounts.google.com/gsi/ | 'none'];
 object-src 'none'; base-uri 'none'; frame-ancestors 'none'; form-action 'self';
 manifest-src 'self'; worker-src 'self';
@@ -1177,7 +1177,7 @@ seja `VITE_API_URL` ou `accounts.google.com` · (5) tamanho por *chunk*
 
 | Variável | Production | Preview | Development |
 |---|---|---|---|
-| `VITE_API_URL` | `https://syyt.tech` | *(vazio, D10)* | `http://localhost:5080` |
+| `VITE_API_URL` | `https://apirivo.noirdataintelligence.com` | *(vazio, D10)* | `http://localhost:5080` |
 | `VITE_GOOGLE_CLIENT_ID` | id público (se D4) | vazio | vazio |
 | `VITE_APP_VERSION` | `$VERCEL_GIT_COMMIT_SHA` (via `vite.config`) | idem | `dev` |
 
@@ -1249,7 +1249,7 @@ seja `VITE_API_URL` ou `accounts.google.com` · (5) tamanho por *chunk*
   `same-origin`.
 - O `preload` do HSTS só com domínio próprio, nunca em `vercel.app`.
 - A CSP é uma só para todos os ambientes. Os previews não falam com a API (D10),
-  por isso `connect-src` só precisa de `https://syyt.tech`.
+  por isso `connect-src` só precisa de `https://apirivo.noirdataintelligence.com`.
 
 ### 9.4 Previews
 

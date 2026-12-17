@@ -11,7 +11,7 @@ const cfg = JSON.parse(readFileSync("vercel.json", "utf8"));
 // dá 404 em produção, embora funcionasse aqui. Falha logo, em vez de enganar.
 if (cfg.cleanUrls) throw new Error("vercel.json: cleanUrls parte a reescrita para /index.html na Vercel.");
 
-// A CSP de produção liga a https://syyt.tech; em teste local a API pode ser outra.
+// A CSP de produção liga a https://apirivo.noirdataintelligence.com; em teste local a API pode ser outra.
 const API_TESTE = process.env.API_TESTE ?? "";
 
 const TIPOS = {
@@ -38,7 +38,7 @@ createServer((req, res) => {
         // Servido em http://localhost: o WebKit aplicaria upgrade-insecure-requests
         // também aqui. Em produção (https) a directiva fica.
         v = v.replace(" upgrade-insecure-requests;", "");
-        if (API_TESTE) v = v.replace("https://syyt.tech", `https://syyt.tech ${API_TESTE}`);
+        if (API_TESTE) v = v.replace("https://apirivo.noirdataintelligence.com", `https://apirivo.noirdataintelligence.com ${API_TESTE}`);
       }
       res.setHeader(key, v);
     }

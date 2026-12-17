@@ -9,7 +9,7 @@ function lerEnvLocal() {
   try {
     for (const linha of readFileSync(".env.local", "utf8").split(/\r?\n/)) {
       const m = /^([A-Z0-9_]+)=(.*)$/.exec(linha.trim());
-      if (m && process.env[m[1]] === undefined) process.env[m[1]] = m[2];
+      if (m && process.env[m[1]] === undefined) process.env[m[1]] = m[2].replace(/^(["'])(.*)\1$/, "$2");
     }
   } catch {
     // sem .env.local: usa o ambiente
@@ -17,7 +17,7 @@ function lerEnvLocal() {
 }
 lerEnvLocal();
 
-const BASE = (process.env.RIVO_PROD_API_URL ?? "https://syyt.tech").replace(/\/+$/, "");
+const BASE = (process.env.RIVO_PROD_API_URL ?? "https://apirivo.noirdataintelligence.com").replace(/\/+$/, "");
 const EMAIL = process.env.RIVO_PROD_EMAIL;
 const PASSWORD = process.env.RIVO_PROD_PASSWORD;
 if (!EMAIL || !PASSWORD) {

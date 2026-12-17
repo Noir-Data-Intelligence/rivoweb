@@ -35,7 +35,7 @@ jobs:
       - name: Build de produção + verificação do bundle
         run: npm run build
         env:
-          VITE_API_URL: https://syyt.tech
+          VITE_API_URL: https://apirivo.noirdataintelligence.com
       # Bloqueia em vulnerabilidades altas nas dependências que vão para o bundle.
       # As de build (Tailwind v3 → braces) ficam visíveis no passo seguinte, sem bloquear.
       - run: npm run audit:prod

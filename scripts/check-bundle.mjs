@@ -40,7 +40,7 @@ for (const f of js) {
 // dentro do Recharts, só no chunk dos gráficos): `redux.js.org/Errors`,
 // `redux-toolkit.js.org/Errors` e `bit.ly/3cXEKWf` (Immer). Os pedidos reais verificam-se no e2e (S26). Um host novo aqui é revisto.
 const PERMITIDOS = [
-  /^https:\/\/syyt\.tech$/,
+  /^https:\/\/apirivo\.noirdataintelligence\.com$/,
   /^http:\/\/www\.w3\.org$/,
   /^https:\/\/react\.dev$/,
   /^https:\/\/reactjs\.org$/,

@@ -1,6 +1,6 @@
 # Rivo — front de produção
 
-SPA em React, TypeScript e Vite para a Rivo Suite. A API é `https://syyt.tech`.
+SPA em React, TypeScript e Vite para a Rivo Suite. A API é `https://apirivo.noirdataintelligence.com`.
 O plano completo (arquitectura, segurança, fases) está em [`PLANO.md`](PLANO.md);
 os pedidos pendentes ao backend estão em [`PEDIDO-BACKEND.md`](PEDIDO-BACKEND.md);
 o que cada perfil pode fazer está em [`FUNCIONALIDADES.md`](FUNCIONALIDADES.md),
@@ -49,7 +49,7 @@ O `vercel.json` traz a CSP e os cabeçalhos. As variáveis de ambiente são esta
 
 | Variável | Production | Preview |
 |---|---|---|
-| `VITE_API_URL` | `https://syyt.tech` | *(não definir: sem API, D10)* |
+| `VITE_API_URL` | `https://apirivo.noirdataintelligence.com` | *(não definir: sem API, D10)* |
 
 A Vercel não aceita variáveis vazias: num Preview, a ausência de `VITE_API_URL`
 vale como vazio. Em Production a ausência faz falhar o build.

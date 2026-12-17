@@ -9,7 +9,7 @@
 import { readFileSync } from "node:fs";
 import { expect, test } from "@playwright/test";
 
-const API = (process.env.RIVO_PROD_API_URL ?? "https://syyt.tech").replace(/\/+$/, "");
+const API = (process.env.RIVO_PROD_API_URL ?? "https://apirivo.noirdataintelligence.com").replace(/\/+$/, "");
 const PERMITIDOS = new Set(["POST /identity/login", "POST /identity/logout"]);
 
 test.skip(process.env.RIVO_SMOKE_PRODUCAO !== "1" || !process.env.RIVO_QA_CONTAS, "Só com RIVO_SMOKE_PRODUCAO=1 e RIVO_QA_CONTAS.");

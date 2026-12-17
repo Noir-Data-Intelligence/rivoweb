@@ -13,7 +13,7 @@ gera-se dele com `npm run api:types` e **nunca se edita à mão** (o CI corre
 | Operações | 546 caminhos |
 | Como | API local em Docker construída a partir de um `git worktree` do `origin/main` (`EXPOSE_OPENAPI=true`); `curl http://localhost:5080/openapi/v1.json` |
 
-O OpenAPI está desligado em produção (`GET https://syyt.tech/openapi/v1.json` →
+O OpenAPI está desligado em produção (`GET https://apirivo.noirdataintelligence.com/openapi/v1.json` →
 404), por isso o ficheiro vem sempre de uma API local no **mesmo commit** que o
 deploy publicou.
 

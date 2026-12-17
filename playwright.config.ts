@@ -4,7 +4,7 @@ import { defineConfig, devices } from "@playwright/test";
  * Dois projectos (§8):
  * - `interface`: o build de produção servido com os cabeçalhos do vercel.json,
  *   com a API simulada em tests/fixtures (nunca no bundle). Corre nos três motores.
- * - `leitura-producao`: smoke contra https://syyt.tech, só GET + login/logout,
+ * - `leitura-producao`: smoke contra https://apirivo.noirdataintelligence.com, só GET + login/logout,
  *   com a conta do .env.local. Só corre quando pedido (RIVO_SMOKE_PRODUCAO=1).
  */
 const API_SIMULADA = "http://localhost:5080";
